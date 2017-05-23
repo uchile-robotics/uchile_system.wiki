@@ -73,7 +73,7 @@ En cada uno de los siguientes recursos, se presenta la documentación de cada pa
 * [bender_behaviors](doc/packages/bender_behaviors.md)
 * [bender_face](doc/packages/bender_face.md)
 * [bender_fieldbus](doc/packages/bender_fieldbus.md)
-* [bender_gazebo](bender_gazebo.md)
+* [bender_gazebo](bender_gazebo)
 * [bender_head](doc/packages/bender_head.md)
 * [bender_joy](doc/packages/bender_joy.md)
 * [bender_launch](doc/packages/bender_launch.md)
