@@ -49,7 +49,7 @@ Se deben instalar modelos básicos en `~/.gazebo/models`.
 
 ```bash
 cdb base
-bash bender_sim/bender_gazebo/install/install.sh 
+bash bender_core/bender_sim/bender_gazebo/install/install.sh 
 ```
 
 ### Error "No namespace found" en Gazebo
