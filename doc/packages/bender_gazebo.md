@@ -3,7 +3,7 @@ bender_gazebo
 
 El package `bender_gazebo` contiene archivos necesarios para la simulación del robot Bender en Gazebo.
 
-[[doc/packages/img/bender_gazebo.png|alt=Imagen AQUI]]
+[[/doc/packages/img/bender_gazebo.png|alt=Imagen AQUI]]
 
 
 Requisitos
