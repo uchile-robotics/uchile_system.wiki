@@ -50,7 +50,8 @@ Se deben instalar modelos básicos en `~/.gazebo/models`.
 
 ```bash
 cdb base
-bash bender_core/bender_sim/bender_gazebo/install/install.sh 
+#version anterior: bash bender_core/bender_sim/bender_gazebo/install/install.sh
+bash bender_core/bender_description/install/install.sh 
 ```
 
 ### Error "No namespace found" en Gazebo
@@ -64,7 +65,8 @@ Simulación
 La simulación en Gazebo incluye controladores de brazos, grippers, base, cabeza, sensores laser (Hokuyo) y RGBD (Asus Xtion). Para lanzar Gazebo se debe ejecutar:
 
 ```bash
-roslaunch bender_gazebo bender.launch 
+#version anterior: roslaunch bender_gazebo bender.launch 
+roslaunch bender_bringup gazebo.launch
 ```
 
 Parametros:
